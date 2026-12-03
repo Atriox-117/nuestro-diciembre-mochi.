@@ -210,3 +210,4 @@ function closeModal(){clearInterval(tm);clearInterval(tw);$('modalBg').classList
 // Música de portada automática: suena al abrir la página; si el navegador la bloquea, arranca con el primer toque o clic.
 (()=>{const a=$('mainAudio'),E=['pointerup','click','touchend','keydown'];const go=()=>{if($('modalBg').classList.contains('show')||document.querySelector('.fin'))return;a.play().then(()=>{setMusicUI(true);E.forEach(v=>removeEventListener(v,go))}).catch(()=>{})};go();E.forEach(v=>addEventListener(v,go))})();
 </script></body></html>
+
